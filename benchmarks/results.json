@@ -1,0 +1,58 @@
+{
+  "train_banks": 12,
+  "test_banks": 10,
+  "accounts_per_bank": 1590,
+  "laundering_share": 0.0732,
+  "normal_mix": {
+    "precision_at": {
+      "launderlens": {
+        "25": 1.0,
+        "50": 1.0,
+        "100": 0.904
+      },
+      "patterns only": {
+        "25": 0.94,
+        "50": 0.764,
+        "100": 0.437
+      },
+      "threshold rules": {
+        "25": 0.132,
+        "50": 0.288,
+        "100": 0.33
+      }
+    },
+    "found_in_top_100": {
+      "collection": 0.6723,
+      "distribution": 0.363,
+      "layered chain": 0.9795,
+      "round trip": 0.9836,
+      "structuring": 0.9966
+    }
+  },
+  "all_rings_subtle": {
+    "precision_at": {
+      "launderlens": {
+        "25": 1.0,
+        "50": 0.998,
+        "100": 0.845
+      },
+      "patterns only": {
+        "25": 0.472,
+        "50": 0.316,
+        "100": 0.174
+      },
+      "threshold rules": {
+        "25": 0.032,
+        "50": 0.092,
+        "100": 0.169
+      }
+    },
+    "found_in_top_100": {
+      "collection": 0.6606,
+      "distribution": 0.2681,
+      "layered chain": 0.9735,
+      "round trip": 0.9918,
+      "structuring": 1.0
+    }
+  }
+}
